@@ -37,6 +37,18 @@ const Footer = () => {
               <li><span className={styles.icon}>📞</span> 08X-XXX-XXXX</li>
               <li><span className={styles.icon}>🕒</span> {t('footer.hours')}</li>
             </ul>
+            <div className={styles.mapContainer}>
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.5496464525895!2d100.52843467460627!3d13.745672297434771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e2992c90a18eb5%3A0x818fb20dbde7320c!2sSiam%20Square!5e0!3m2!1sen!2sth!4v1718872583274!5m2!1sen!2sth" 
+                width="100%" 
+                height="150" 
+                style={{ border: 0 }} 
+                allowFullScreen="" 
+                loading="lazy" 
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Google Maps"
+              ></iframe>
+            </div>
           </div>
           
           <div className={styles.socialLinks}>

@@ -80,6 +80,14 @@
   font-size: 1.2rem;
 }
 
+.mapContainer {
+  margin-top: 20px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 2px solid rgba(255, 139, 167, 0.2);
+}
+
 .socialIcons {
   display: flex;
   flex-direction: column;
