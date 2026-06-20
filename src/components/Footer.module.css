@@ -1,0 +1,135 @@
+.footer {
+  position: relative;
+  background-color: var(--bg-color);
+  margin-top: auto;
+}
+
+.waveContainer {
+  position: absolute;
+  top: -28px;
+  left: 0;
+  width: 100%;
+  height: 28px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wave {
+  width: 100%;
+  height: 100%;
+}
+
+.footerContent {
+  background-color: #fff;
+  padding: 60px 0 40px;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 50px;
+}
+
+.brandInfo {
+  max-width: 300px;
+}
+
+.logoWrapper {
+  background: var(--bg-color);
+  display: inline-block;
+  padding: 15px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.footerLogo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.brandDesc {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.contactInfo h4, .socialLinks h4 {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.contactInfo ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contactInfo li {
+  margin-bottom: 15px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.05rem;
+}
+
+.icon {
+  font-size: 1.2rem;
+}
+
+.socialIcons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.socialBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  background: var(--bg-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-main);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.socialBtn:hover {
+  background: #fff;
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateX(10px);
+  box-shadow: var(--shadow-sm);
+}
+
+.copyright {
+  text-align: center;
+  padding: 25px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .footerGrid {
+    text-align: center;
+  }
+  
+  .brandInfo {
+    margin: 0 auto;
+  }
+  
+  .contactInfo li {
+    justify-content: center;
+  }
+  
+  .socialBtn:hover {
+    transform: translateY(-5px);
+  }
+}
